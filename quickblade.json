@@ -1,0 +1,29 @@
+{
+  "name": "quickblade",
+  "version": "2.0.0",
+  "description": "QuickBlade - Independent multi-agent project management system",
+  "agents": {
+    "planner": "qb-planner",
+    "executor": "qb-executor",
+    "wave-executor": "qb-wave-executor",
+    "researchers": {
+      "stack": "qb-researcher-stack",
+      "features": "qb-researcher-features",
+      "architecture": "qb-researcher-architecture",
+      "pitfalls": "qb-researcher-pitfalls"
+    },
+    "synthesizer": "qb-synthesizer",
+    "roadmapper": "qb-roadmapper",
+    "checker": "qb-checker",
+    "verifier": "qb-verifier"
+  },
+  "default_config": {
+    "mode": "interactive",
+    "depth": "standard",
+    "features": {
+      "research": true,
+      "checker": false,
+      "verifier": false
+    }
+  }
+}
